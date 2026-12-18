@@ -2,21 +2,27 @@
 using namespace std;
 
 int main() {
-    int n, i = 1, total = 0;
+    int level = 1, jawab, hasil;
 
-    cout << "Jumlah deret yang diinginkan: ";
-    cin >> n;
+    cout << "\n===== Zaaidaan Alyaa Abdi Afif=====\n";
+    cout << "\n===== PROGRAM GAME MATEMATIKA =====\n";
 
-    while (i <= n) {
-        cout << i;
-        total += i;
+    do {
+        hasil = level + (level * 5);
+        cout << "Level " << level << "\n";
+        cout << "Berapa hasil dari " << level << " + " << (level * 5) << " ? ";
+        cin >> jawab;
 
-        if (i < n) cout << " + ";
-        i++;
-    }
+        if (jawab == hasil) {
+            cout << "Benar! Naik level!\n\n";
+            level++;
+        } else {
+            cout << "Game Over\n";
+            return 0;
+        }
+    } while (level <= 5);
 
-    cout << " = " << total << "\n";
-
+    cout << "Selamat! Kamu menyelesaikan semua level!\n";
     return 0;
 }
 
