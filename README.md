@@ -1,1 +1,0 @@
-# Praktikum-Algo-2026
